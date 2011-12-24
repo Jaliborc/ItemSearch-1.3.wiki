@@ -10,9 +10,10 @@ But there are situations were you may want to make more specific searches. For e
 * To search trough the items tooltips, type `tt:[search]`. For instance, `tt:binds` will find all items that can be bound to account, on equip, or on pickup.
 
 ## Search Operators
-* Searches can be negated using `!`. For example, `!q:epic` will find all items that are **NOT** epic.
-* A union of two searches can be performed using the `|` operator. Typing `q:epic|t:weapon` will find all items that are either epic **OR** weapons.
-* An intersection of two searches can be performed using the `&` operator. For instance, `q:epic&t:weapon` will find all items that are epic **AND** weapons
+* `!` - Negates a search. For example, `!q:epic` will find all items that are **NOT** epic.
+* `|` - Joins two searches. Typing `q:epic|t:weapon` will find all items that are either epic **OR** weapons.
+* `&` - Intersects two searches. For instance, `q:epic&t:weapon` will find all items that are epic **AND** weapons
+* `>`, `<`, `<=`, `=>` - Performs comparisons on numerical searches. For example, typing `lvl: >30` will find all items with level higher than 30.
 
 ## Search Keywords
 The following search keywords can also be used:
