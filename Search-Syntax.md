@@ -16,6 +16,7 @@ But there are situations were you may want to make more specific searches. For e
 
 ## Search Keywords
 The following search keywords can also be used:
+
 * soulbound, bound, bop - Bind on pickup items.
 * bou - Bind on use items.
 * boe - Bind on equip items.
