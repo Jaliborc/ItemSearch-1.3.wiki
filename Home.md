@@ -1,1 +1,0 @@
-Welcome to the LibItemSearch-1.0 wiki!
