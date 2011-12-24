@@ -10,14 +10,14 @@ But there are situations were you may want to make more specific searches. For e
 * To search trough the items tooltips, type `tt:[search]`. For instance, `tt:binds` will find all items that can be bound to account, on equip, or on pickup.
 
 ## Search Operators
-* Searches can be negated using `!`. For example, `!q:epic` will find all items that are NOT epic.
+* Searches can be negated using `!`. For example, `!q:epic` will find all items that are **NOT** epic.
 * A union of two searches can be performed using the `|` operator. Typing `q:epic|t:weapon` will find all items that are either epic **OR** weapons.
 * An intersection of two searches can be performed using the `&` operator. For instance, `q:epic&t:weapon` will find all items that are epic **AND** weapons
 
 ## Search Keywords
 The following search keywords can also be used:
-* a`soulbound`, `bound`, `bop` - Bind on pickup items.
-* `bou` - Bind on use items.
-* `boe` - Bind on equip items.
-* `boa` - Bind on account items.
-* `quest` - Quest bound items.
+* soulbound, bound, bop - Bind on pickup items.
+* bou - Bind on use items.
+* boe - Bind on equip items.
+* boa - Bind on account items.
+* quest - Quest bound items.
