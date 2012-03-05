@@ -5,7 +5,7 @@ But there are situations were you may want to make more specific searches. For e
 ## Specific Searching
 * To find an item by type, subtype, or equip location, type `t:[search]`. For instance, `t:weapon` will find all weapons.
 * To find an item by quality, type `q:[quality]`. For example, `q:epic` will find all epic items.
-* To find an item by name, type `n:[name]`. For instance, typing `n:muffins` will find all items with names containing "muffins".
+* To find an item by name, type `n:[name]` or `name:[name]`. For instance, typing `n:muffins` will find all items with names containing "muffins".
 * To find items in an equipment set, type `s:[set]`. For example, `s:fire` will find all items in equipment sets you have with names that start with `fire`.
 * To search trough the items tooltips, type `tt:[search]`. For instance, `tt:binds` will find all items that can be bound to account, on equip, or on pickup.
 
