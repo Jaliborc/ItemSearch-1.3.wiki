@@ -1,4 +1,4 @@
-As in most search engines, typing plain text will leave the engine to understand what you are looking for, by perform a smart search. And, most of the times, that is all you need.
+Ass in most search engines, typing plain text will leave the engine to understand what you are looking for, by perform a smart search. And, most of the times, that is all you need.
 
 But there are situations were you may want to make more specific searches. For example, typing "banana" will find any item with "banana" in it's name, but typing "armor" will find both items that have "armor" in their name, as well any in the "armor" category.
 
