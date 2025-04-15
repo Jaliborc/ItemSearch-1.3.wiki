@@ -3,12 +3,12 @@ As in most search engines, typing plain text will leave the engine to understand
 Understanding this syntax will allow you to make more specific searches:
 
 ## Search Operators
-| Operators | Description |
-|---------- |-------------|
-| `not`¹, `!`, `~`  | Negates a search. For example, `!q:epic` will find all items that are **NOT** epic. |
-| `or`¹, `\|`| Joins two searches. Typing `q:epic or t:weapon` will find all items that are either epic **OR** weapons. |
-| `and`¹, `&`       | Intersects two searches. For instance, `q:epic and t:weapon` will find all items that are epic **AND** weapons. |
-| `>`, `<`, `<=`, `=>` | Performs comparisons on numerical searches. For example, typing `lvl: >30` will find all items with level **HIGHER** than 30. |
+| Operators | Description | Example |
+|----------|-------------|---------|
+| `not`¹, `!`, `~` | Negates a search | `!q:epic` finds all non-epic items |
+| `or`¹, `\|` | Joins two searches | `q:epic or t:weapon` finds epic items OR weapons |
+| `and`¹, `&` | Intersects two searches | `q:epic and t:weapon` finds items that are both epic AND weapons |
+| `>`, `<`, `<=`, `=>` | Performs numerical comparisons | `lvl: >30` finds items with level above 30 |
 
 > ¹ localized according to game client
 
