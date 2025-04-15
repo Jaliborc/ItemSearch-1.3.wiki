@@ -16,10 +16,12 @@ Understanding this syntax will allow you to make more specific searches:
 | Term          | Description |
 |---------------|-------------|
 | `soulbound`¹  | Soulbound items. |
+| `quest`       | Quest bound items. |
+| `account`     | Account bound items. |
+| `warband`     | Warband bound items. |
 | `bop`         | Bind on pickup items. |
 | `bou`         | Bind on use items. |
 | `boe`         | Bind on equip items. |
-| `boq`         | Quest bound items. |
 
 > ¹ localized according to game client
 
