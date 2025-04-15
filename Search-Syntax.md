@@ -15,10 +15,8 @@ Understanding this syntax will allow you to make more specific searches:
 ## Keywords
 | Term          | Description |
 |---------------|-------------|
-| `soulbound`¹  | Soulbound items. |
-| `quest`       | Quest bound items. |
-| `account`     | Account bound items. |
-| `warband`     | Warband bound items. |
+| `soulbound`¹  | Bound items. |
+| `quest`¹      | Quest bound items. |
 | `bop`         | Bind on pickup items. |
 | `bou`         | Bind on use items. |
 | `boe`         | Bind on equip items. |
