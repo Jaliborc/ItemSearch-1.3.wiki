@@ -5,7 +5,7 @@ Understanding this syntax will allow you to make more specific searches:
 ## Search Operators
 | Operators | Description | Example |
 |----------|-------------|---------|
-| `not`¹, `!`, `~` | Negates a search | `!q:epic` finds all non-epic items |
+| `not`¹, `!`, `~` | Negates a search | `q:!epic` finds all non-epic items |
 | `or`¹, `\|` | Joins two searches | `q:epic or t:weapon` finds epic items OR weapons |
 | `and`¹, `&` | Intersects two searches | `q:epic and t:weapon` finds items that are both epic AND weapons |
 | `>`, `<`, `<=`, `=>` | Performs numerical comparisons | `lvl: >30` finds items with level above 30 |
